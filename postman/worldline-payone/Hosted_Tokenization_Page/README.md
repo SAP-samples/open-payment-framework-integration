@@ -31,9 +31,7 @@ For step 6. The Merchant ID is the PSP ID, You can found it in the Payone mercha
 
 ![](./images/Payone_merchant_id.png)
 
-
-
-### Setting up Your Payone Test Account to work with OPF ###
+### Get the credentials for your Payone integration ###
 Once you have created you Payone test account, do the following to set it up to work with OPF:
 
 1. Configure the payment API key/secret pair in the Merchant Portal, follow these steps:
@@ -111,9 +109,7 @@ Fetch the stored ``secret webhook secret key`` during your Webhook configuration
 Add the following domains to the domain allowlist in OPF workbench. For instructions, see [Adding Tenant-specific Domain to Allowlist
 ](https://help.sap.com/docs/OPEN_PAYMENT_FRAMEWORK/3580ff1b17144b8780c055bbb7c2bed3/a6836485b4494cfaad4033b4ee7a9c64.html).
 
-
 ``payment.payone.com`` for production
-
 ``payment.preprod.payone.com`` for test
 
 
