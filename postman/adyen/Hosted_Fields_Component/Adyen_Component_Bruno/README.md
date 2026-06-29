@@ -45,15 +45,15 @@ Create an Adyen payment integration in the OPF workbench. For detailed instructi
 
    With Adyen, you have a single [company account](https://docs.adyen.com/account/account-structure/#company-account), and one or more sub-accounts called [merchant accounts](https://docs.adyen.com/account/account-structure/#company-account). Determine an initial structure for testing that will best represent what you will do once you are processing live. You will have another opportunity when going live to finalize your account structure.
 
-3. **Create a user for yourself and your team members**
+2. **Create a user for yourself and your team members**
 
    You receive an admin user account for yourself when signing up. [Create additional users](https://docs.adyen.com/account/users/) for your team members as needed.
 
-5. **Get API credentials**
+3. **Get API credentials**
 
    Get your test API key and client key, which you'll need when building your integration. You can refer to [Create an API credential](https://docs.adyen.com/development-resources/api-credentials/#new-credential) for detailed instructions.
 
-7. **Add payment methods**
+4. **Add payment methods**
 
    [Add the payment methods](https://docs.adyen.com/payment-methods/add-payment-methods/) you want to accept with your integration.
 
@@ -209,11 +209,11 @@ Create the APM in your OPF workbench by following this [Help Portal](https://hel
 
 Step 2:
 Go to your configuration, edit the "Alternative Payment Method" under the "General Information" area:
-![](images/select_configured_APM.png)
+![](../images/select_configured_APM.png)
 
 Step 3:
 Check if the APM is mapped correctly in Configuration Components (Notification).
-![](images/apm_get_mapped_in_opf.png)
+![](../images/apm_get_mapped_in_opf.png)
 
 
 ## Validating the Configuration in OPF Workbench
