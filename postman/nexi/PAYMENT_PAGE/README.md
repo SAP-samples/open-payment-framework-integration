@@ -102,10 +102,6 @@ Depending on your environment, add the following domains to the domain allowlist
 ``int-ecommerce.nexi.it`` for test
 ``ecommerce.nexi.it`` for production
 
-## Other configurations about Domain ##
-
-If your can not send a refund request successfully and get an error of code 500, you need to add provider's domain into a permission list on [cx-commerce/cds-configuration](https://github.tools.sap/cx-commerce/cds-configuration/blob/main/istio/service-entries/cds-b-sus.yaml)
-
 ## Editing the Postman Collection in the Postman App ##
 
    1. Import the two files at the same time to Postman.
