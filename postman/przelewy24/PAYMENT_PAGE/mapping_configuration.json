@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "7b0a4c21-5f8e-4d3a-9c62-przelewy24p24",
+    "_postman_id": "21a57d6e-f8af-4e59-9e34-cbea27431ec3",
     "name": "Przelewy24 Payment Page Config Collection",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
@@ -17,126 +17,43 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"key\": \"host\", \"value\": \"{{p24ApiHost}}\", \"sensitive\": false}",
+              "raw": "{\"id\":\"7518652889230479360\",\"sensitive\":false,\"value\":\"{{host}}\",\"key\":\"host\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
-            }
-          },
-          "response": []
-        },
-        {
-          "name": "Variable_merchantId",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
+            },
             "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
               "host": [
                 "{{rootUrl}}"
               ],
               "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
                 "variables"
+                
               ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"key\": \"merchantId\", \"value\": \"{{merchantId}}\", \"sensitive\": false}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
             }
           },
           "response": []
-        },
-        {
-          "name": "Variable_posId",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"key\": \"posId\", \"value\": \"{{posId}}\", \"sensitive\": false}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
-            }
-          },
-          "response": []
-        },
+        }
+        ,
         {
           "name": "Variable_crc",
           "request": {
@@ -146,83 +63,43 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"key\": \"crc\", \"value\": \"{{crcKey}}\", \"sensitive\": true}",
+              "raw": "{\"id\":\"7518652896612450304\",\"sensitive\":true,\"value\":\"{{crc}}\",\"key\":\"crc\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
-            }
-          },
-          "response": []
-        },
-        {
-          "name": "Variable_channel",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
+            },
             "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
               "host": [
                 "{{rootUrl}}"
               ],
               "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
                 "variables"
+                
               ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"key\": \"channel\", \"value\": \"{{p24Channel}}\", \"sensitive\": false}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
             }
           },
           "response": []
-        },
+        }
+        ,
         {
           "name": "Variable_language",
           "request": {
@@ -232,40 +109,181 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"key\": \"language\", \"value\": \"{{p24Language}}\", \"sensitive\": false}",
+              "raw": "{\"id\":\"7518652903042318336\",\"sensitive\":false,\"value\":\"{{language}}\",\"key\":\"language\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
+              ]
             }
           },
           "response": []
-        },
+        }
+        ,
+        {
+          "name": "Variable_channel",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":\"7518652900970336256\",\"sensitive\":false,\"value\":\"{{channel}}\",\"key\":\"channel\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        ,
+        {
+          "name": "Variable_merchantId",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":\"7518652893135372288\",\"sensitive\":false,\"value\":\"{{merchantId}}\",\"key\":\"merchantId\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        ,
+        {
+          "name": "Variable_posId",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":\"7518652895022813184\",\"sensitive\":false,\"value\":\"{{posId}}\",\"key\":\"posId\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        ,
         {
           "name": "Variable_p24ShippingType",
           "request": {
@@ -275,40 +293,43 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"key\": \"p24ShippingType\", \"value\": \"{{p24ShippingType}}\", \"sensitive\": false}",
+              "raw": "{\"id\":\"7539644948774916096\",\"sensitive\":false,\"value\":\"{{p24ShippingType}}\",\"key\":\"p24ShippingType\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
+              ]
             }
           },
           "response": []
-        },
+        }
+        ,
         {
           "name": "Variable_p24SellerCategory",
           "request": {
@@ -318,87 +339,47 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "variables"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"key\": \"p24SellerCategory\", \"value\": \"{{p24SellerCategory}}\", \"sensitive\": false}",
+              "raw": "{\"id\":\"7539645366372401152\",\"sensitive\":false,\"value\":\"{{p24SellerCategory}}\",\"key\":\"p24SellerCategory\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
-            }
-          },
-          "response": []
-        }
-      ]
-    },
-    {
-      "name": "AccountGroup",
-      "item": [
-        {
-          "name": "Account Group Patch",
-          "request": {
-            "method": "PATCH",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
+            },
             "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}",
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
               "host": [
                 "{{rootUrl}}"
               ],
               "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
                 "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "variables"
+                
               ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"authorizationTimeoutDays\": \"{{authorizationTimeoutDays}}\"}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
             }
           },
           "response": []
         }
-      ]
-    },
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
     {
       "name": "Account",
       "item": [
@@ -411,85 +392,110 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"capturePattern\": \"{{capturePattern}}\", \"enableOverCapture\": \"{{enableOverCapture}}\", \"enableCaptureReAuth\": \"{{enableCaptureReAuth}}\"}",
+              "raw": "{\"enableCaptureReAuth\":\"{{enableCaptureReAuth}}\",\"enableOverCapture\":\"{{enableOverCapture}}\",\"capturePattern\":\"{{capturePattern}}\"}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                
+              ]
             }
           },
           "response": []
         }
-      ]
-    },
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
+    {
+      "name": "AccountGroup",
+      "item": [
+        {
+          "name": "Account Group Patch",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"authorizationTimeoutDays\":{{authorizationTimeoutDays}}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
     {
       "name": "Authentications",
       "item": [
         {
-          "name": "Basic_auth",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/authentications",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "authentications"
-              ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"id\": 9001, \"method\": \"BASIC_AUTH\", \"name\": \"przelewy24-outbound-basic_export\", \"username\": \"{{authentication_outbound_basic_auth_username_export_9001}}\", \"password\": \"{{authentication_outbound_basic_auth_password_export_9001}}\"}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
+          "name": "Ip_allowlist",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "e6ccf100-531c-4cf5-a7a7-e71dba8777d4",
+                "exec": [
+                  "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_inbound_ip_allowlist_1472\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
+                  
+                ],
+                "type": "text/javascript"
               }
             }
-          },
-          "response": []
-        },
-        {
-          "name": "Hmac_outbound_signature_calculation_register",
+          ],
           "request": {
             "method": "POST",
             "header": [
@@ -497,121 +503,210 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/authentications",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "authentications"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"id\": 9002, \"method\": \"HMAC_OUTBOUND_SIGNATURE_CALCULATION\", \"name\": \"przelewy24-sign-register_export\", \"algorithm\": \"SHA-384\", \"charset\": \"UTF-8\", \"baseEncoding\": \"BASE16_LOWERCASE\", \"isHmacSignature\": false, \"source\": \"{\\\"sessionId\\\":\\\"${input.referenceId}\\\",\\\"merchantId\\\":${vars.merchantId},\\\"amount\\\":${input.amountInExponent},\\\"currency\\\":\\\"${input.currency}\\\",\\\"crc\\\":\\\"${vars.crc}\\\"}\"}",
+              "raw": "{\"method\":\"IP_ALLOWLIST\",\"name\":\"P24 Notification IP Allowlist_export\",\"ipAllowlist\":{\"ipAddress\":[\"5.252.202.254\",\"5.252.202.255\",\"20.215.81.124\"],\"ipRange\":[],\"ipCidr\":[\"193.178.213.0\/24\",\"91.220.177.0\/24\",\"20.215.183.48\/28\",\"134.112.88.8\/29\"]},\"id\":1472}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
-            }
-          },
-          "response": []
-        },
-        {
-          "name": "Hmac_outbound_signature_calculation_notification_verify",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
+            },
             "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/authentications",
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/authentications",
               "host": [
                 "{{rootUrl}}"
               ],
               "path": [
-                "{{service}}",
-                "merchant",
+                "{{service}}"
+                ,
+                "merchant"
+                ,
                 "authentications"
+                
               ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"id\": 9003, \"method\": \"HMAC_OUTBOUND_SIGNATURE_CALCULATION\", \"name\": \"przelewy24-sign-notification-verify_export\", \"algorithm\": \"SHA-384\", \"charset\": \"UTF-8\", \"baseEncoding\": \"BASE16_LOWERCASE\", \"isHmacSignature\": false, \"source\": \"{\\\"sessionId\\\":\\\"${input.customFields.p24SessionId}\\\",\\\"orderId\\\":${input.customFields.p24NotifOrderId},\\\"amount\\\":${input.customFields.p24NotifAmount},\\\"currency\\\":\\\"${input.customFields.p24NotifCurrency}\\\",\\\"crc\\\":\\\"${vars.crc}\\\"}\"}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
-            }
-          },
-          "response": []
-        },
-        {
-          "name": "Ip_allowlist_notification",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/authentications",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "authentications"
-              ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"id\": 9004, \"method\": \"IP_ALLOWLIST\", \"name\": \"przelewy24-inbound-ip-allowlist_export\", \"ipAllowlist\": {\"ipAddress\": [\"5.252.202.254\", \"5.252.202.255\", \"20.215.81.124\"], \"ipCidr\": [\"193.178.213.0/24\", \"91.220.177.0/24\", \"20.215.183.48/28\", \"134.112.88.8/29\"], \"ipRange\": []}}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
             }
           },
           "response": []
         }
-      ]
-    },
+        ,
+        {
+          "name": "Hmac_outbound_signature_calculation",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "521a0837-f22c-4162-b0b1-5f0c38a61924",
+                "exec": [
+                  "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_hmac_outbound_signature_calculation_1363\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
+                  
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"charset\":\"UTF-8\",\"baseEncoding\":\"BASE16_LOWERCASE\",\"method\":\"HMAC_OUTBOUND_SIGNATURE_CALCULATION\",\"name\":\"P24 Register Sign_export\",\"source\":\"{\\\"sessionId\\\":\\\"${input.referenceId}\\\",\\\"merchantId\\\":${vars.merchantId},\\\"amount\\\":${input.amountInExponent},\\\"currency\\\":\\\"PLN\\\",\\\"crc\\\":\\\"${vars.crc}\\\"}\",\"id\":1363,\"isHmacSignature\":false,\"algorithm\":\"SHA-384\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/authentications",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "authentications"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        ,
+        {
+          "name": "Basic_auth",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "b2390c1c-84ea-4fce-a2bc-cf3f8209130a",
+                "exec": [
+                  "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_basic_auth_1362\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
+                  
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"password\":\"{{authentication_outbound_basic_auth_password_export_1362}}\",\"method\":\"BASIC_AUTH\",\"name\":\"P24 Basic Auth (sandbox)_export\",\"id\":1362,\"username\":\"{{authentication_outbound_basic_auth_username_export_1362}}\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/authentications",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "authentications"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        ,
+        {
+          "name": "Hmac_outbound_signature_calculation",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "135dd79b-a1e3-480c-a4eb-45db9aefc238",
+                "exec": [
+                  "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_hmac_outbound_signature_calculation_1473\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
+                  
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"charset\":\"UTF-8\",\"baseEncoding\":\"BASE16_LOWERCASE\",\"method\":\"HMAC_OUTBOUND_SIGNATURE_CALCULATION\",\"name\":\"P24 Notification Verify Sign_export\",\"source\":\"{\\\"sessionId\\\":\\\"${input.customFields.p24SessionId}\\\",\\\"orderId\\\":${input.customFields.p24NotifOrderId},\\\"amount\\\":${input.customFields.p24NotifAmount},\\\"currency\\\":\\\"${input.customFields.p24NotifCurrency}\\\",\\\"crc\\\":\\\"${vars.crc}\\\"}\",\"id\":1473,\"isHmacSignature\":false,\"algorithm\":\"SHA-384\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/authentications",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "authentications"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
     {
       "name": "Preprocessing_methods",
       "item": [
         {
           "name": "preprocessing-p24-notification-verify-then-status-121269ce-8a89-4362-9429-1edab399d93c",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "id": "7d192d30-cec0-4af5-a579-7a6f84b1e962",
+                "exec": [
+                  "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"preprocessingMethod_p24-notification-verify-then-status_121269ce-8a89-4362-9429-1edab399d93c\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
+                  
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
           "request": {
             "method": "POST",
             "header": [
@@ -619,86 +714,39 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"name\":\"p24-notification-verify-then-status\",\"contentType\":\"application\/json\",\"requestExample\":\"{\\\"merchantId\\\": 37920, \\\"posId\\\": 37920, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"originAmount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"orderId\\\": 123456789, \\\"methodId\\\": 154, \\\"statement\\\": \\\"p24-abc-1\\\", \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\"}\",\"requestMappingFields\":{\"mappings\":[{\"from\":\"sessionId\",\"to\":\"p24SessionId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"orderId\",\"to\":\"p24NotifOrderId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"amount\",\"to\":\"p24NotifAmount\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"currency\",\"to\":\"p24NotifCurrency\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"originAmount\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"posId\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"merchantId\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"statement\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"sign\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"methodId\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"preprocessors\":[{\"id\":\"c86568c8-52f2-4f1c-ba04-9ed65a1eb623\",\"preprocessorType\":\"API\",\"outboundMappings\":[{\"url\":\"${vars.host}\/api\/v1\/transaction\/verify\",\"authenticationIds\":[\"{{authentication_outbound_hmac_outbound_signature_calculation_1473}}\",\"{{authentication_outbound_basic_auth_1362}}\"],\"method\":\"PUT\",\"requestContentType\":\"application\/json\",\"requestExample\":\"{\\\"merchantId\\\": 37920, \\\"posId\\\": 37920, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"orderId\\\": 123456789, \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\"}\",\"responseExample\":\"{\\\"data\\\": {\\\"status\\\": \\\"success\\\"}, \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[{\"from\":\"$.merchantId\",\"to\":\"${vars.merchantId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.posId\",\"to\":\"${vars.posId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.sessionId\",\"to\":\"${input.customFields.p24SessionId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.amount\",\"to\":\"${input.customFields.p24NotifAmount}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.currency\",\"to\":\"${input.customFields.p24NotifCurrency}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.orderId\",\"to\":\"${input.customFields.p24NotifOrderId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.sign\",\"to\":\"${auth.hmac.digest}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseHeaders\":null,\"responseMappingFields\":{\"mappings\":[{\"from\":\"httpStatusCode\",\"to\":\"transactionStatus\",\"map\":{\"400\":\"REJECTED\",\"401\":\"REJECTED\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"STATUS\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"httpStatusCode\",\"to\":\"p24VerifyHttpStatus\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"STATUS\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"responseCode\",\"to\":\"p24VerifyResponseCode\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.status\",\"to\":\"p24VerifyDataStatus\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseContentType\":\"application\/json\",\"headers\":null,\"formArrayIndicator\":null},{\"url\":\"${vars.host}\/api\/v1\/transaction\/by\/sessionId\/${input.customFields.p24SessionId}\",\"authenticationIds\":[\"{{authentication_outbound_basic_auth_1362}}\"],\"method\":\"GET\",\"requestContentType\":\"application\/json\",\"requestExample\":null,\"responseExample\":\"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[]},\"responseHeaders\":null,\"outboundConditionAssignment\":{\"path\":null,\"type\":\"API\",\"conditionId\":\"ee486aad-6eef-457b-a48b-c6b62044748f\"},\"responseMappingFields\":{\"mappings\":[{\"from\":\"#object\",\"to\":\"payload\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":null,\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false}]},\"responseContentType\":\"application\/json\",\"headers\":null,\"formArrayIndicator\":null}],\"algorithm\":null,\"baseEncoding\":null,\"contentBaseEncoding\":null,\"charset\":null,\"secret\":null,\"secretType\":null,\"blockMode\":null,\"padding\":null,\"initializationVector\":null,\"authenticationTag\":null,\"securityProvider\":null}],\"preprocessorIds\":[\"c86568c8-52f2-4f1c-ba04-9ed65a1eb623\"],\"requestParameters\":null,\"id\":\"121269ce-8a89-4362-9429-1edab399d93c\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/preprocessing-methods",
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/preprocessing-methods",
               "host": [
                 "{{rootUrl}}"
               ],
               "path": [
-                "{{service}}",
-                "merchant",
+                "{{service}}"
+                ,
+                "merchant"
+                ,
                 "preprocessing-methods"
+                
               ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"name\": \"p24-notification-verify-then-status\", \"contentType\": \"application/json\", \"requestExample\": \"{\\\"merchantId\\\": 12345, \\\"posId\\\": 12345, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"originAmount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"orderId\\\": 123456789, \\\"methodId\\\": 154, \\\"statement\\\": \\\"p24-abc-1\\\", \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\"}\", \"requestMappingFields\": {\"mappings\": [{\"from\": \"sessionId\", \"to\": \"p24SessionId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"orderId\", \"to\": \"p24NotifOrderId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"amount\", \"to\": \"p24NotifAmount\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"currency\", \"to\": \"p24NotifCurrency\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"originAmount\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"posId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"merchantId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"statement\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"sign\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"methodId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}, \"preprocessors\": [{\"id\": \"c86568c8-52f2-4f1c-ba04-9ed65a1eb623\", \"preprocessorType\": \"API\", \"outboundMappings\": [{\"url\": \"${vars.host}/api/v1/transaction/verify\", \"authenticationIds\": [\"{{authentication_outbound_hmac_signature_calculation_9003}}\", \"{{authentication_outbound_basic_auth_9001}}\"], \"method\": \"PUT\", \"requestContentType\": \"application/json\", \"requestExample\": \"{\\\"merchantId\\\": 12345, \\\"posId\\\": 12345, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"orderId\\\": 123456789, \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\"}\", \"responseExample\": \"{\\\"data\\\": {\\\"status\\\": \\\"success\\\"}, \\\"responseCode\\\": 0}\", \"requestMappingFields\": {\"mappings\": [{\"from\": \"$.merchantId\", \"to\": \"${vars.merchantId}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.posId\", \"to\": \"${vars.posId}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.sessionId\", \"to\": \"${input.customFields.p24SessionId}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.amount\", \"to\": \"${input.customFields.p24NotifAmount}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.currency\", \"to\": \"${input.customFields.p24NotifCurrency}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.orderId\", \"to\": \"${input.customFields.p24NotifOrderId}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.sign\", \"to\": \"${auth.hmac.digest}\", \"arrayMapping\": false, \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}, \"responseMappingFields\": {\"mappings\": []}, \"responseContentType\": \"application/json\"}, {\"url\": \"${vars.host}/api/v1/transaction/by/sessionId/${input.customFields.p24SessionId}\", \"authenticationIds\": [\"{{authentication_outbound_basic_auth_9001}}\"], \"method\": \"GET\", \"requestContentType\": \"application/json\", \"responseExample\": \"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\", \"requestMappingFields\": {\"mappings\": []}, \"responseMappingFields\": {\"mappings\": [{\"from\": \"#object\", \"to\": \"payload\", \"arrayMapping\": false, \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}]}, \"responseContentType\": \"application/json\"}]}], \"preprocessorIds\": [\"c86568c8-52f2-4f1c-ba04-9ed65a1eb623\"], \"id\": \"121269ce-8a89-4362-9429-1edab399d93c\"}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
             }
           },
           "response": []
         }
-      ]
-    },
-    {
-      "name": "Authorization",
-      "item": [
-        {
-          "name": "Authorization",
-          "request": {
-            "method": "PUT",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
-              }
-            ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/authorization",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "authorization"
-              ]
-            },
-            "body": {
-              "mode": "raw",
-              "raw": "{\"id\": 9101, \"pattern\": \"FULL_PAGE\", \"requestType\": \"AUTHORIZATION\", \"destination\": {\"url\": \"${vars.host}/trnRequest/${input.customFields.p24Token}\", \"method\": \"GET\", \"contentType\": \"application/json\", \"authenticationIds\": [], \"form\": []}, \"remoteApiOutboundMappings\": [{\"url\": \"${vars.host}/api/v1/transaction/register\", \"authenticationIds\": [\"{{authentication_outbound_basic_auth_9001}}\", \"{{authentication_outbound_hmac_signature_calculation_9002}}\"], \"method\": \"POST\", \"requestContentType\": \"application/json\", \"requestExample\": \"{\\\"merchantId\\\": 0, \\\"posId\\\": 0, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"description\\\": \\\"order\\\", \\\"email\\\": \\\"shopper@example.com\\\", \\\"country\\\": \\\"PL\\\", \\\"language\\\": \\\"pl\\\", \\\"urlReturn\\\": \\\"https://shop.example.com/return\\\", \\\"urlStatus\\\": \\\"https://opf.example.com/notification\\\", \\\"channel\\\": 16, \\\"waitForResult\\\": true, \\\"regulationAccept\\\": false, \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\", \\\"client\\\": \\\"Jan Kowalski\\\", \\\"address\\\": \\\"ul. Pastelowa 8\\\", \\\"zip\\\": \\\"60-198\\\", \\\"city\\\": \\\"Poznan\\\", \\\"phone\\\": \\\"481321132123\\\", \\\"transferLabel\\\": \\\"000000A000000KFU\\\", \\\"additional\\\": {\\\"PSU\\\": {\\\"IP\\\": \\\"127.0.0.1\\\", \\\"userAgent\\\": \\\"Mozilla/5.0\\\"}, \\\"shipping\\\": {\\\"type\\\": 0, \\\"address\\\": \\\"ul. Pastelowa 8\\\", \\\"zip\\\": \\\"60-198\\\", \\\"city\\\": \\\"Poznan\\\", \\\"country\\\": \\\"PL\\\"}}, \\\"cart\\\": [{\\\"name\\\": \\\"Product\\\", \\\"description\\\": \\\"Product description\\\", \\\"quantity\\\": 1, \\\"price\\\": 1000, \\\"number\\\": \\\"SKU-1\\\", \\\"sellerId\\\": \\\"12345\\\", \\\"sellerCategory\\\": \\\"electronics\\\"}]}\", \"responseExample\": \"{\\\"data\\\": {\\\"token\\\": \\\"a1b2c3d4e5-f6g7h8-i9j0k1\\\"}, \\\"responseCode\\\": 0}\", \"requestMappingFields\": {\"mappings\": [{\"from\": \"$.merchantId\", \"to\": \"${vars.merchantId}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.posId\", \"to\": \"${vars.posId}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.sessionId\", \"to\": \"${input.referenceId}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.amount\", \"to\": \"${input.amountInExponent}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.currency\", \"to\": \"${input.currency}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.description\", \"to\": \"${input.referenceId}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.email\", \"to\": \"${input.emailAddress}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.country\", \"to\": \"${input.billingAddress.country}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.language\", \"to\": \"${vars.language}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.urlReturn\", \"to\": \"${input.resultURL}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.urlStatus\", \"to\": \"${input.notificationURL}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.channel\", \"to\": \"${vars.channel}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.waitForResult\", \"to\": \"true\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.regulationAccept\", \"to\": \"false\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.sign\", \"to\": \"${auth.hmac.digest}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.client\", \"to\": \"${(input.billingAddress.firstName!'')} ${(input.billingAddress.lastName!'')}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": true}, {\"from\": \"$.address\", \"to\": \"${input.billingAddress.addressLine1}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.zip\", \"to\": \"${input.billingAddress.postalCode}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.city\", \"to\": \"${input.billingAddress.city}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.phone\", \"to\": \"<#assign p = (input.billingAddress.phoneNumber!'')?replace('[^0-9]','','r')>${(p?length <= 12)?then(p,'')}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": true}, {\"from\": \"$.transferLabel\", \"to\": \"${input.orderId}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.PSU.IP\", \"to\": \"${input.browserInfo.ipAddress}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.PSU.userAgent\", \"to\": \"${input.browserInfo.userAgent}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.cart[0].name\", \"to\": \"${input.lineItems[*].productName}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.cart[0].description\", \"to\": \"${input.lineItems[*].description?replace('<[^>]*>',' ','r')}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": true}, {\"from\": \"$.cart[0].quantity\", \"to\": \"${input.lineItems[*].quantity}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.cart[0].price\", \"to\": \"${(input.lineItems[*].lineTotalInExponent?number * input.amountInExponent?number / (input.amountInExponent?number + (input.totalDiscountInExponent!0)?number) / input.lineItems[*].quantity?number)?floor?c}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": true}, {\"from\": \"$.cart[0].number\", \"to\": \"${input.lineItems[*].productId}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.shipping.type\", \"to\": \"${vars.p24ShippingType}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.shipping.address\", \"to\": \"${input.shippingAddress.addressLine1}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.shipping.zip\", \"to\": \"${input.shippingAddress.postalCode}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.shipping.city\", \"to\": \"${input.shippingAddress.city}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.additional.shipping.country\", \"to\": \"${input.shippingAddress.country}\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.cart[0].sellerId\", \"to\": \"${vars.posId}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"$.cart[0].sellerCategory\", \"to\": \"${vars.p24SellerCategory}\", \"arrayPath\": \"$.cart\", \"arrayMapping\": true, \"lineItemGroup\": 0, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}, \"responseMappingFields\": {\"mappings\": [{\"from\": \"responseCode\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.token\", \"to\": \"p24Token\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}, \"responseContentType\": \"application/json\"}], \"verify\": {\"remoteVerifyAuthorizationMappings\": [{\"url\": \"${vars.host}/api/v1/transaction/by/sessionId/${input.referenceId}\", \"authenticationIds\": [\"{{authentication_outbound_basic_auth_9001}}\"], \"method\": \"GET\", \"requestContentType\": \"application/json\", \"responseExample\": \"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\", \"requestMappingFields\": {\"mappings\": []}, \"responseMappingFields\": {\"mappings\": [{\"from\": \"data.amount\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.currency\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.sessionId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"responseCode\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.orderId\", \"to\": \"pspReference\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.orderId\", \"to\": \"p24OrderId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.statement\", \"to\": \"p24Statement\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.paymentMethod\", \"to\": \"p24MethodId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.paymentMethod\", \"to\": \"paymentMethod\", \"map\": {\"20\": \"onlineBankingPl\", \"25\": \"onlineBankingPl\", \"26\": \"onlineBankingPl\", \"27\": \"onlineBankingPl\", \"31\": \"onlineBankingPl\", \"32\": \"onlineBankingPl\", \"33\": \"onlineBankingPl\", \"35\": \"onlineBankingPl\", \"45\": \"onlineBankingPl\", \"48\": \"onlineBankingPl\", \"64\": \"onlineBankingPl\", \"65\": \"onlineBankingPl\", \"68\": \"onlineBankingPl\", \"79\": \"onlineBankingPl\", \"82\": \"onlineBankingPl\", \"85\": \"onlineBankingPl\", \"88\": \"onlineBankingPl\", \"94\": \"onlineBankingPl\", \"102\": \"onlineBankingPl\", \"103\": \"onlineBankingPl\", \"105\": \"onlineBankingPl\", \"108\": \"onlineBankingPl\", \"110\": \"onlineBankingPl\", \"112\": \"onlineBankingPl\", \"113\": \"onlineBankingPl\", \"119\": \"onlineBankingPl\", \"121\": \"onlineBankingPl\", \"131\": \"onlineBankingPl\", \"135\": \"onlineBankingPl\", \"141\": \"onlineBankingPl\", \"143\": \"onlineBankingPl\", \"144\": \"onlineBankingPl\", \"146\": \"onlineBankingPl\", \"154\": \"blik\"}, \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.status\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.status\", \"to\": \"transactionStatus\", \"map\": {\"0\": \"REJECTED\", \"1\": \"PENDING\", \"2\": \"ACCEPTED\", \"3\": \"REJECTED\"}, \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.status\", \"to\": \"result\", \"map\": {\"0\": \"UNAUTHORIZED\", \"1\": \"DELAYED\", \"2\": \"AUTHORIZED\", \"3\": \"CANCELLED\"}, \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}, \"responseContentType\": \"application/json\"}]}}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
-            }
-          },
-          "response": []
-        }
-      ]
-    },
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
     {
       "name": "Notification",
       "item": [
@@ -711,41 +759,165 @@
                 "key": "Authorization",
                 "value": "{{token}}",
                 "type": "text"
-              },
-              {
-                "key": "Content-Type",
-                "value": "application/json",
-                "type": "text"
               }
             ],
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}/merchant/accountgroups/{{accountGroupId}}/accounts/{{accountId}}/notification",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}",
-                "merchant",
-                "accountgroups",
-                "{{accountGroupId}}",
-                "accounts",
-                "{{accountId}}",
-                "notification"
-              ]
-            },
             "body": {
               "mode": "raw",
-              "raw": "{\"id\": 9102, \"requestType\": \"NOTIFICATION\", \"inboundMapping\": {\"preprocessingMethodId\": \"{{preprocessingMethod_p24-notification-verify-then-status_121269ce-8a89-4362-9429-1edab399d93c}}\", \"authenticationIds\": [\"{{authentication_inbound_ip_allowlist_9004}}\"], \"contentType\": \"application/json\", \"requestMapping\": {\"authorization\": {\"requestExample\": \"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\", \"requestMappingFields\": {\"mappings\": [{\"from\": \"#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.#object\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": true, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.sessionId\", \"to\": \"referenceId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.orderId\", \"to\": \"pspReference\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.orderId\", \"to\": \"p24OrderId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.amount\", \"to\": \"authorizationAmountInExponent\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.currency\", \"to\": \"p24Currency\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.statement\", \"to\": \"p24Statement\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.paymentMethod\", \"to\": \"p24MethodId\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": true, \"persistCustomField\": true, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.status\", \"to\": \"transactionStatus\", \"map\": {\"0\": \"REJECTED\", \"1\": \"DELAYED\", \"2\": \"ACCEPTED\", \"3\": \"CANCELLED\"}, \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"data.paymentMethod\", \"to\": \"paymentMethod\", \"map\": {\"20\": \"onlineBankingPl\", \"25\": \"onlineBankingPl\", \"26\": \"onlineBankingPl\", \"27\": \"onlineBankingPl\", \"31\": \"onlineBankingPl\", \"32\": \"onlineBankingPl\", \"33\": \"onlineBankingPl\", \"35\": \"onlineBankingPl\", \"45\": \"onlineBankingPl\", \"48\": \"onlineBankingPl\", \"64\": \"onlineBankingPl\", \"65\": \"onlineBankingPl\", \"68\": \"onlineBankingPl\", \"79\": \"onlineBankingPl\", \"82\": \"onlineBankingPl\", \"85\": \"onlineBankingPl\", \"88\": \"onlineBankingPl\", \"94\": \"onlineBankingPl\", \"102\": \"onlineBankingPl\", \"103\": \"onlineBankingPl\", \"105\": \"onlineBankingPl\", \"108\": \"onlineBankingPl\", \"110\": \"onlineBankingPl\", \"112\": \"onlineBankingPl\", \"113\": \"onlineBankingPl\", \"119\": \"onlineBankingPl\", \"121\": \"onlineBankingPl\", \"131\": \"onlineBankingPl\", \"135\": \"onlineBankingPl\", \"141\": \"onlineBankingPl\", \"143\": \"onlineBankingPl\", \"144\": \"onlineBankingPl\", \"146\": \"onlineBankingPl\", \"154\": \"blik\"}, \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": false, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"AUTHORIZATION\", \"to\": \"requestType\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}, {\"from\": \"responseCode\", \"arrayMapping\": false, \"mappingFieldType\": \"BODY\", \"fixed\": true, \"isCustom\": false, \"persistCustomField\": false, \"isSensitive\": false, \"isObject\": false, \"isArrayElement\": false, \"isScript\": false}]}}}, \"responseMapping\": {\"content\": \"OK\"}}}",
+              "raw": "{\"id\":11525,\"requestType\":\"NOTIFICATION\",\"enabled\":null,\"configurationId\":null,\"googlePayGateway\":null,\"createdAt\":\"2026-10-21T12:41:57.732Z\",\"updatedAt\":\"2026-10-21T12:41:57.732Z\",\"inboundMapping\":{\"preprocessingMethodId\":\"{{preprocessingMethod_p24-notification-verify-then-status_121269ce-8a89-4362-9429-1edab399d93c}}\",\"authenticationIds\":[\"{{authentication_inbound_ip_allowlist_1472}}\"],\"contentType\":\"application\/json\",\"requestMapping\":{\"authorization\":{\"requestExample\":\"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[{\"from\":\"data.amount\",\"to\":\"authorizationAmountInExponent\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.orderId\",\"to\":\"pspReference\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.paymentMethod\",\"to\":\"paymentMethod\",\"map\":{\"20\":\"onlineBankingPl\",\"25\":\"onlineBankingPl\",\"26\":\"onlineBankingPl\",\"27\":\"onlineBankingPl\",\"31\":\"onlineBankingPl\",\"32\":\"onlineBankingPl\",\"33\":\"onlineBankingPl\",\"35\":\"onlineBankingPl\",\"45\":\"onlineBankingPl\",\"48\":\"onlineBankingPl\",\"64\":\"onlineBankingPl\",\"65\":\"onlineBankingPl\",\"68\":\"onlineBankingPl\",\"79\":\"onlineBankingPl\",\"82\":\"onlineBankingPl\",\"85\":\"onlineBankingPl\",\"88\":\"onlineBankingPl\",\"94\":\"onlineBankingPl\",\"102\":\"onlineBankingPl\",\"103\":\"onlineBankingPl\",\"105\":\"onlineBankingPl\",\"108\":\"onlineBankingPl\",\"110\":\"onlineBankingPl\",\"112\":\"onlineBankingPl\",\"113\":\"onlineBankingPl\",\"119\":\"onlineBankingPl\",\"121\":\"onlineBankingPl\",\"131\":\"onlineBankingPl\",\"135\":\"onlineBankingPl\",\"141\":\"onlineBankingPl\",\"143\":\"onlineBankingPl\",\"144\":\"onlineBankingPl\",\"146\":\"onlineBankingPl\",\"154\":\"blik\",\"241\":\"CREDIT_CARD\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.sessionId\",\"to\":\"referenceId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"AUTHORIZATION\",\"to\":\"requestType\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.status\",\"to\":\"transactionStatus\",\"map\":{\"0\":\"REJECTED\",\"1\":\"DELAYED\",\"2\":\"ACCEPTED\",\"3\":\"CANCELLED\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.orderId\",\"to\":\"p24OrderId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.currency\",\"to\":\"p24Currency\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.statement\",\"to\":\"p24Statement\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.paymentMethod\",\"to\":\"p24MethodId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"responseCode\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false}]}}},\"responseMapping\":{\"content\":\"OK\"}}}",
               "options": {
                 "raw": {
                   "language": "json"
                 }
               }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/notification",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "notification"
+                
+              ]
             }
           },
           "response": []
         }
-      ]
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
+    {
+      "name": "Authorization",
+      "item": [
+        {
+          "name": "Authorization",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":11526,\"pattern\":\"FULL_PAGE\",\"requestType\":\"AUTHORIZATION\",\"destination\":{\"url\":\"${vars.host}\/trnRequest\/${input.customFields.p24Token}\",\"method\":\"GET\",\"contentType\":\"application\/json\",\"body\":null,\"authenticationIds\":[],\"form\":[]},\"enabled\":null,\"configurationId\":null,\"googlePayGateway\":null,\"createdAt\":\"2026-10-21T12:49:29.348Z\",\"updatedAt\":\"2026-10-21T12:49:29.348Z\",\"remoteApiOutboundMappings\":[{\"url\":\"${vars.host}\/api\/v1\/transaction\/register\",\"authenticationIds\":[\"{{authentication_outbound_hmac_outbound_signature_calculation_1363}}\",\"{{authentication_outbound_basic_auth_1362}}\"],\"method\":\"POST\",\"requestContentType\":\"application\/json\",\"requestExample\":\"{\\\"merchantId\\\": 0, \\\"posId\\\": 0, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"description\\\": \\\"order\\\", \\\"email\\\": \\\"shopper@example.com\\\", \\\"country\\\": \\\"PL\\\", \\\"language\\\": \\\"pl\\\", \\\"urlReturn\\\": \\\"https:\/\/shop.example.com\/return\\\", \\\"urlStatus\\\": \\\"https:\/\/opf.example.com\/notification\\\", \\\"channel\\\": 16, \\\"waitForResult\\\": true, \\\"regulationAccept\\\": false, \\\"sign\\\": \\\"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\\\", \\\"client\\\": \\\"Jan Kowalski\\\", \\\"address\\\": \\\"ul. Pastelowa 8\\\", \\\"zip\\\": \\\"60-198\\\", \\\"city\\\": \\\"Poznan\\\", \\\"phone\\\": \\\"481321132123\\\", \\\"transferLabel\\\": \\\"000000A000000KFU\\\", \\\"additional\\\": {\\\"PSU\\\": {\\\"IP\\\": \\\"127.0.0.1\\\", \\\"userAgent\\\": \\\"Mozilla\/5.0\\\"}, \\\"shipping\\\": {\\\"type\\\": 0, \\\"address\\\": \\\"ul. Pastelowa 8\\\", \\\"zip\\\": \\\"60-198\\\", \\\"city\\\": \\\"Poznan\\\", \\\"country\\\": \\\"PL\\\"}}, \\\"cart\\\": [{\\\"name\\\": \\\"Product\\\", \\\"description\\\": \\\"Product description\\\", \\\"quantity\\\": 1, \\\"price\\\": 1000, \\\"number\\\": \\\"SKU-1\\\", \\\"sellerId\\\": \\\"37920\\\", \\\"sellerCategory\\\": \\\"electronics\\\"}]}\",\"responseExample\":\"{\\\"data\\\": {\\\"token\\\": \\\"a1b2c3d4e5-f6g7h8-i9j0k1\\\"}, \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[{\"from\":\"$.merchantId\",\"to\":\"${vars.merchantId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.posId\",\"to\":\"${vars.posId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.sessionId\",\"to\":\"${input.referenceId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.amount\",\"to\":\"${input.amountInExponent}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.currency\",\"to\":\"PLN\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.description\",\"to\":\"${input.referenceId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.email\",\"to\":\"${input.emailAddress}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.country\",\"to\":\"${input.billingAddress.country}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.language\",\"to\":\"${vars.language}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.urlReturn\",\"to\":\"${input.resultURL}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.urlStatus\",\"to\":\"${input.notificationURL}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.channel\",\"to\":\"${vars.channel}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.waitForResult\",\"to\":\"true\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.regulationAccept\",\"to\":\"false\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.sign\",\"to\":\"${auth.hmac.digest}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.client\",\"to\":\"${(input.billingAddress.firstName!'')} ${(input.billingAddress.lastName!'')}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":true},{\"from\":\"$.address\",\"to\":\"${input.billingAddress.addressLine1}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.zip\",\"to\":\"${input.billingAddress.postalCode}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.city\",\"to\":\"${input.billingAddress.city}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.phone\",\"to\":\"<#assign p = (input.billingAddress.phoneNumber!'')?replace('[^0-9]','','r')>${(p?length <= 12)?then(p,'')}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":true},{\"from\":\"$.transferLabel\",\"to\":\"${input.orderId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.PSU.IP\",\"to\":\"${input.browserInfo.ipAddress}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.PSU.userAgent\",\"to\":\"${input.browserInfo.userAgent}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.cart[0].name\",\"to\":\"${input.lineItems[*].productName}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.cart[0].description\",\"to\":\"${input.lineItems[*].description?replace('<[^>]*>',' ','r')}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":true},{\"from\":\"$.cart[0].quantity\",\"to\":\"${input.lineItems[*].quantity}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.cart[0].price\",\"to\":\"${(input.lineItems[*].lineTotalInExponent?number * input.amountInExponent?number \/ (input.amountInExponent?number + (input.totalDiscountInExponent!0)?number) \/ input.lineItems[*].quantity?number)?floor?c}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":true},{\"from\":\"$.cart[0].number\",\"to\":\"${input.lineItems[*].productId}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.shipping.type\",\"to\":\"${vars.p24ShippingType}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.shipping.address\",\"to\":\"${input.shippingAddress.addressLine1}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.shipping.zip\",\"to\":\"${input.shippingAddress.postalCode}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.shipping.city\",\"to\":\"${input.shippingAddress.city}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.additional.shipping.country\",\"to\":\"${input.shippingAddress.country}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.cart[0].sellerId\",\"to\":\"${vars.posId}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.cart[0].sellerCategory\",\"to\":\"${vars.p24SellerCategory}\",\"map\":null,\"arrayPath\":\"$.cart\",\"arrayMapping\":true,\"lineItemGroup\":0,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseHeaders\":null,\"responseMappingFields\":{\"mappings\":[{\"from\":\"responseCode\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.token\",\"to\":\"p24Token\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseContentType\":\"application\/json\",\"headers\":null,\"formArrayIndicator\":null}],\"verify\":{\"localVerifyMapping\":null,\"localVerifyAuthenticationId\":null,\"remoteVerifyAuthorizationMappings\":[{\"url\":\"${vars.host}\/api\/v1\/transaction\/by\/sessionId\/${input.referenceId}\",\"authenticationIds\":[\"{{authentication_outbound_basic_auth_1362}}\"],\"method\":\"GET\",\"requestContentType\":\"application\/json\",\"requestExample\":null,\"responseExample\":\"{\\\"data\\\": {\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"status\\\": 2, \\\"amount\\\": 1000, \\\"currency\\\": \\\"PLN\\\", \\\"statement\\\": \\\"p24-abc-1\\\", \\\"paymentMethod\\\": 154}, \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[]},\"responseHeaders\":null,\"responseMappingFields\":{\"mappings\":[{\"from\":\"data.amount\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.currency\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.sessionId\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"responseCode\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.orderId\",\"to\":\"pspReference\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.orderId\",\"to\":\"p24OrderId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.statement\",\"to\":\"p24Statement\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.paymentMethod\",\"to\":\"p24MethodId\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.paymentMethod\",\"to\":\"paymentMethod\",\"map\":{\"20\":\"onlineBankingPl\",\"25\":\"onlineBankingPl\",\"26\":\"onlineBankingPl\",\"27\":\"onlineBankingPl\",\"31\":\"onlineBankingPl\",\"32\":\"onlineBankingPl\",\"33\":\"onlineBankingPl\",\"35\":\"onlineBankingPl\",\"45\":\"onlineBankingPl\",\"48\":\"onlineBankingPl\",\"64\":\"onlineBankingPl\",\"65\":\"onlineBankingPl\",\"68\":\"onlineBankingPl\",\"79\":\"onlineBankingPl\",\"82\":\"onlineBankingPl\",\"85\":\"onlineBankingPl\",\"88\":\"onlineBankingPl\",\"94\":\"onlineBankingPl\",\"102\":\"onlineBankingPl\",\"103\":\"onlineBankingPl\",\"105\":\"onlineBankingPl\",\"108\":\"onlineBankingPl\",\"110\":\"onlineBankingPl\",\"112\":\"onlineBankingPl\",\"113\":\"onlineBankingPl\",\"119\":\"onlineBankingPl\",\"121\":\"onlineBankingPl\",\"131\":\"onlineBankingPl\",\"135\":\"onlineBankingPl\",\"141\":\"onlineBankingPl\",\"143\":\"onlineBankingPl\",\"144\":\"onlineBankingPl\",\"146\":\"onlineBankingPl\",\"154\":\"blik\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.status\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.status\",\"to\":\"transactionStatus\",\"map\":{\"0\":\"REJECTED\",\"1\":\"PENDING\",\"2\":\"ACCEPTED\",\"3\":\"REJECTED\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data.status\",\"to\":\"result\",\"map\":{\"0\":\"UNAUTHORIZED\",\"1\":\"DELAYED\",\"2\":\"AUTHORIZED\",\"3\":\"CANCELLED\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseContentType\":\"application\/json\",\"headers\":null,\"formArrayIndicator\":null}]}}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/authorization",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "authorization"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    ,
+    {
+      "name": "Refund",
+      "item": [
+        {
+          "name": "Refund",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"id\":11527,\"requestType\":\"REFUND\",\"outboundMappings\":[{\"url\":\"${vars.host}\/api\/v1\/transaction\/refund\",\"authenticationIds\":[\"{{authentication_outbound_basic_auth_1362}}\"],\"method\":\"POST\",\"requestContentType\":\"application\/json\",\"requestExample\":\"{\\\"requestId\\\": \\\"idem\\\", \\\"refundsUuid\\\": \\\"uuid\\\", \\\"urlStatus\\\": \\\"https:\/\/opf.example.com\/notification\\\", \\\"refunds\\\": [{\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"description\\\": \\\"refund\\\"}]}\",\"responseExample\":\"{\\\"data\\\": [{\\\"orderId\\\": 123456789, \\\"sessionId\\\": \\\"ref\\\", \\\"amount\\\": 1000, \\\"description\\\": \\\"refund\\\", \\\"status\\\": true, \\\"message\\\": \\\"success\\\"}], \\\"responseCode\\\": 0}\",\"requestMappingFields\":{\"mappings\":[{\"from\":\"$.requestId\",\"to\":\"${input.idempotencyKey}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.refundsUuid\",\"to\":\"${input.idempotencyKey}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.urlStatus\",\"to\":\"${input.notificationURL}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.refunds[0].orderId\",\"to\":\"${input.authPspReference}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.refunds[0].sessionId\",\"to\":\"${input.referenceId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.refunds[0].amount\",\"to\":\"${input.amountInExponent}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"$.refunds[0].description\",\"to\":\"${input.referenceId}\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false}]},\"responseHeaders\":null,\"responseMappingFields\":{\"mappings\":[{\"from\":\"data[0].amount\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data[0].description\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data[0].sessionId\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"responseCode\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data[0].orderId\",\"to\":\"pspReference\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data[0].status\",\"to\":\"transactionStatus\",\"map\":{\"true\":\"ACCEPTED\",\"false\":\"REJECTED\"},\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"data[0].message\",\"to\":\"p24RefundMessage\",\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":false,\"isCustom\":true,\"persistCustomField\":true,\"isSensitive\":false,\"isObject\":false,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"#object\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false},{\"from\":\"['data.#object']\",\"to\":null,\"map\":null,\"arrayPath\":null,\"arrayMapping\":false,\"lineItemGroup\":null,\"mappingFieldType\":\"BODY\",\"fixed\":true,\"isCustom\":false,\"persistCustomField\":false,\"isSensitive\":false,\"isObject\":true,\"isArrayElement\":false,\"isScript\":false}]},\"responseContentType\":\"application\/json\",\"headers\":null,\"formArrayIndicator\":null}],\"enabled\":null,\"configurationId\":null,\"googlePayGateway\":null,\"createdAt\":\"2026-10-21T12:51:16.029Z\",\"updatedAt\":\"2026-10-21T12:51:16.029Z\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/refund",
+              "host": [
+                "{{rootUrl}}"
+              ],
+              "path": [
+                "{{service}}"
+                ,
+                "merchant"
+                ,
+                "accountgroups"
+                ,
+                "{{accountGroupId}}"
+                ,
+                "accounts"
+                ,
+                "{{accountId}}"
+                ,
+                "refund"
+                
+              ]
+            }
+          },
+          "response": []
+        }
+        
+      ],
+      "protocolProfileBehavior": {}
+    }
+    
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "let url = pm.request.url.toString();\nif(pm.environment.get(\"service\")==null || pm.environment.get(\"service\")===\"\"){\n    let updateUrl = url.replace(\"\/{{service}}\",\"\")\n    pm.request.url = updateUrl;\n}"
+        ]
+      }
     }
   ]
+  ,
+  "protocolProfileBehavior": {}
 }
