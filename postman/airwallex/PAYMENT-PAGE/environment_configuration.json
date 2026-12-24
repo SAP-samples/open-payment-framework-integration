@@ -9,7 +9,7 @@
     },
     {
       "key": "rootUrl",
-      "value": "https:\/\/opf-iss-d0.opf.commerce.stage.context.cloud.sap",
+      "value": "",
       "enabled": true
     },
     {
@@ -71,7 +71,7 @@
     ,
     {
       "key": "clientId",
-      "value": "S7Gc3rhMT-28TwqK-E2Rdw",
+      "value": "S7*******w",
       "enabled": true
     }
     ,
