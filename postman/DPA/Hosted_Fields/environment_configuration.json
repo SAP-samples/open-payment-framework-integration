@@ -9,7 +9,7 @@
     },
     {
       "key": "rootUrl",
-      "value": "https:\/\/opf-iss-d0.opf.commerce.stage.context.cloud.sap",
+      "value": "",
       "enabled": true
     },
     {
@@ -59,19 +59,19 @@
     ,
     {
       "key": "clientId",
-      "value": "sb-307eef39-93c5-4707-9a1f-50e014a151cc!b544739|digitalpayments-internal-m2m!b16",
+      "value": "",
       "enabled": true
     }
     ,
     {
       "key": "clientSecret",
-      "value": "28704cc9-390e-4d37-af2f-e0024708e506$Ghb_g7dQWZsvrsYfrbgOBmK2XQf2zSJLjGKFZwbqGwo=",
+      "value": "",
       "enabled": true
     }
     ,
     {
       "key": "APIBaseURL",
-      "value": "digitalpayments-core.internal-digitalpayments-sap.cfapps.eu10.hana.ondemand.com",
+      "value": "",
       "enabled": true
     }
     ,
