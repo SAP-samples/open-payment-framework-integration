@@ -1,5 +1,5 @@
 {
-  "id": "6da1eeef-1354-4173-8a74-b47ec7786d63",
+  "id": "a03e9b27-85a2-48aa-8712-131222f22039",
   "name": "Przelewy24 Payment Page",
   "values": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "key": "rootUrl",
-      "value": "https://<your-opf-tenant>",
+      "value": "https:\/\/<your-opf-tenant>.opf.commerce.stage.context.cloud.sap",
       "enabled": true
     },
     {
@@ -83,12 +83,6 @@
     ,
     {
       "key": "channel",
-      "value": "12290",
-      "enabled": true
-    }
-    ,
-    {
-      "key": "merchantId",
       "value": "",
       "enabled": true
     }
@@ -107,7 +101,7 @@
     ,
     {
       "key": "p24SellerCategory",
-      "value": "",
+      "value": "electronics",
       "enabled": true
     }
     
