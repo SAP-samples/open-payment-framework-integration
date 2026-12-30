@@ -1,6 +1,6 @@
 {
   "info": {
-    "_postman_id": "459054ef-99c0-464d-82f3-0e788def2724",
+    "_postman_id": "15cd8bf6-08a5-4a15-8af2-e65c3943cf98",
     "name": "Przelewy24 Payment Page_Config_Collection",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
@@ -329,52 +329,6 @@
           },
           "response": []
         }
-        ,
-        {
-          "name": "Variable_merchantId",
-          "request": {
-            "method": "POST",
-            "header": [
-              {
-                "key": "Authorization",
-                "value": "{{token}}",
-                "type": "text"
-              }
-            ],
-            "body": {
-              "mode": "raw",
-              "raw": "{\"id\":\"7543917260516884480\",\"sensitive\":false,\"value\":\"{{merchantId}}\",\"key\":\"merchantId\"}",
-              "options": {
-                "raw": {
-                  "language": "json"
-                }
-              }
-            },
-            "url": {
-              "raw": "{{rootUrl}}/{{service}}\/merchant\/accountgroups\/{{accountGroupId}}\/accounts\/{{accountId}}\/variables",
-              "host": [
-                "{{rootUrl}}"
-              ],
-              "path": [
-                "{{service}}"
-                ,
-                "merchant"
-                ,
-                "accountgroups"
-                ,
-                "{{accountGroupId}}"
-                ,
-                "accounts"
-                ,
-                "{{accountId}}"
-                ,
-                "variables"
-                
-              ]
-            }
-          },
-          "response": []
-        }
         
       ],
       "protocolProfileBehavior": {}
@@ -487,7 +441,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "4f34e383-061a-4a1a-9b9e-8b0bcacb851c",
+                "id": "479c39fe-7c25-45aa-ab51-e858b55bf7f0",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_inbound_ip_allowlist_1472\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
@@ -538,7 +492,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "0c745045-5957-4d3a-8322-9159657051e7",
+                "id": "e3babb74-c47b-4402-b174-cdf95d46e168",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_inbound_hmac_signature_calculation_1481\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
@@ -589,7 +543,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "f037dfeb-a212-4671-91fc-0385b0faacc0",
+                "id": "3f5ee191-27e2-4210-8bb8-5ce0ce8967ff",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_hmac_outbound_signature_calculation_1363\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
@@ -640,7 +594,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "03913ba1-78c8-416d-96ff-afffc9812fb5",
+                "id": "9526e6d2-f27a-4d7f-8285-2760918d31ba",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_basic_auth_1362\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
@@ -691,7 +645,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "705f33ce-aa34-4ec1-801c-eaf953480ed4",
+                "id": "173ccbd2-102f-4aea-8666-b0d610254aac",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"authentication_outbound_hmac_outbound_signature_calculation_1473\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
@@ -749,7 +703,7 @@
             {
               "listen": "test",
               "script": {
-                "id": "ea97a8d5-376c-4915-980d-e4c126150298",
+                "id": "4ffc216d-7d28-4242-bfc3-8d1b87228d79",
                 "exec": [
                   "tests[\"Status code is 201\"] = responseCode.code === 201;    \npm.test(\"Location is present\", function () {\n    pm.response.to.have.header(\"Location\");\n    var location=pm.response.headers.get(\"Location\");\n    pm.environment.set(\"preprocessingMethod_p24-notification-verify-then-status_121269ce-8a89-4362-9429-1edab399d93c\", location.substring(location.lastIndexOf(\"\/\")+1,location.length));\n});"
                   
